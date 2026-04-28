@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NP Ceiling Design</title>
+<style>
+body{margin:0;font-family:Arial, sans-serif;background:#0b1320;color:white;scroll-behavior:smooth}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 40px;background:#0b1320;position:sticky;top:0}
+header img{height:60px}
+nav button{margin:0 10px;background:none;border:none;color:white;padding:10px 15px;border-radius:5px;cursor:pointer;transition:0.3s}
+nav button:hover{background:#d4af37;color:black}
+.section{display:none;padding:60px}
+.active{display:block}
+.hero{display:flex;align-items:center;justify-content:space-between}
+.hero-text{max-width:50%}
+.hero h1{font-size:40px}
+.hero p{color:#ccc}
+.btn{padding:12px 20px;margin-top:15px;border:none;cursor:pointer}
+.btn-primary{background:#d4af37;color:black}
+.btn-outline{background:none;border:1px solid #d4af37;color:#d4af37}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.grid img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:10px;
+transition: transform 0.4s ease, box-shadow 0.4s ease;
+cursor:pointer;
+}
+
+.grid img:hover{
+transform: scale(1.08);
+box-shadow:0 10px 25px rgba(0,0,0,0.5);
+}
+
+.grid img:hover{
+transform: scale(1.08);
+box-shadow:0 10px 25px rgba(0,0,0,0.5);
+}
+form input,form textarea{width:100%;padding:10px;margin:10px 0;border-radius:5px;border:none}
+footer{text-align:center;padding:20px;background:#000}
+</style>
+</head>
+<body>
+
+<header>
+<img src="WhatsApp Image 2026-04-28 at 14.36.40.jpeg" alt="logo" style="height:70px;border-radius:10px;">
+<nav>
+<button onclick="showPage('accueil')">ACCUEIL</button>
+<button onclick="showPage('gallerie')">GALLERIE</button>
+<button onclick="showPage('contact')">CONTACT</button>
+</nav>
+</header>
+
+<!-- ACCUEIL -->
+<section id="accueil" class="section active">
+<div class="hero">
+<div class="hero-text">
+<h1>L'élégance au plafond</h1>
+<p>Nous concevons des plafonds modernes et haut de gamme.</p>
+<button class="btn btn-primary" onclick="sendWhatsApp()">Réserver</button>
+<button class="btn btn-outline" onclick="showPage('gallerie')">Voir la galerie</button>
+</div>
+<img src="https://via.placeholder.com/500">
+</div>
+<div style="margin-top:40px">
+<h2>Nos réalisations</h2>
+<p>Découvrez quelques-uns de nos plafonds modernes et élégants réalisés avec précision et créativité.</p>
+<div class="grid" style="margin-top:20px">
+<img src="1.jpeg">
+<img src="WhatsApp Image 2026-04-28 at 13.24.11.jpeg">
+<img src="WhatsApp Image 2026-04-28 at 13.24.10.jpeg">
+<img src="WhatsApp Image 2026-04-28 at 13.24.08.jpeg">
+</div>
+</div>
+</section>
+
+<!-- GALLERIE -->
+<section id="gallerie" class="section">
+<h2>Notre Galerie</h2>
+<div class="grid">
+<img src="WhatsApp Image 2026-04-28 at 13.24.11 (1).jpeg">
+<img src="WhatsApp Image 2026-04-28 at 13.24.11.jpeg">
+<img src="WhatsApp Image 2026-04-28 at 13.24.10.jpeg">
+<img src="WhatsApp Image 2026-04-28 at 13.24.08.jpeg">
+<img src="WhatsApp Image 2026-04-28 at 13.24.06.jpeg">
+<img src="WhatsApp Image 2026-04-28 at 13.24.04.jpeg">
+<img src="WhatsApp Image 2026-04-28 at 13.24.03 (1).jpeg">
+<img src="WhatsApp Image 2026-04-28 at 13.24.02 (1).jpeg">
+<img src="WhatsApp Image 2026-04-28 at 13.24.00.jpeg">
+<img src="WhatsApp Image 2026-04-28 at 13.23.58.jpeg">
+<img src="WhatsApp Image 2026-04-28 at 13.23.57.jpeg">
+<img src="WhatsApp Image 2026-04-28 at 13.23.56.jpeg">
+<img src="WhatsApp Image 2026-04-28 at 13.23.55.jpeg">
+<img src="WhatsApp Image 2026-04-28 at 13.23.53.jpeg">
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+<h2>Contactez-nous</h2>
+<p>Parlez-nous de votre projet et obtenez une réponse rapide via WhatsApp.</p>
+
+<div class="grid" style="margin-bottom:20px">
+<img src="WhatsApp Image 2026-04-28 at 13.23.55.jpeg">
+<img src="WhatsApp Image 2026-04-28 at 13.23.53.jpeg">
+</div>
+
+<form>
+<input type="text" placeholder="Nom">
+<input type="email" placeholder="Email">
+<textarea placeholder="Message"></textarea>
+<button class="btn btn-primary" onclick="sendFormWhatsApp(event)">Envoyer votre demande via WhatsApp</button>
+</form>
+</section>
+
+<footer>
+<p>© 2024 NP Ceiling Design</p>
+</footer>
+
+<!-- BOUTON WHATSAPP -->
+<a href="https://wa.me/233240580233" target="_blank" class="whatsapp">💬</a>
+
+<style>
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+font-size:30px;
+padding:15px;
+border-radius:50%;
+text-decoration:none;
+box-shadow:0 4px 10px rgba(0,0,0,0.3);
+transition:0.3s;
+}
+.whatsapp:hover{
+transform:scale(1.1);
+}
+</style>
+
+<script>
+function showPage(page){
+  document.querySelectorAll('.section').forEach(sec=>sec.classList.remove('active'));
+  document.getElementById(page).classList.add('active');
+}
+function sendWhatsApp(){
+  let message = "Bonjour, je souhaite faire une réservation.";
+  let phone = "233240580233";
+  let url = "https://wa.me/" + phone + "?text=" + encodeURIComponent(message);
+  window.open(url, '_blank');
+}
+
+function sendFormWhatsApp(event){
+  event.preventDefault();
+  let name = document.querySelector('input[type="text"]').value;
+  let email = document.querySelector('input[type="email"]').value;
+  let message = document.querySelector('textarea').value;
+
+  let fullMessage = `Bonjour, je m'appelle ${name}. Email: ${email}. Message: ${message}`;
+  let phone = "233240580233"; // remplace par ton numéro
+  let url = "https://wa.me/" + phone + "?text=" + encodeURIComponent(fullMessage);
+
+  window.open(url, '_blank');
+}
+</script>
+
+</body>
+</html>
